@@ -35,24 +35,29 @@ decide where to focus next quarter. This repo contains:
 ```
 data/           Raw synthetic CRM export (untouched, includes dirty rows)
 db/             SQLite database built from data/
-scripts/        Data generation + DB loading scripts (reproducible, seeded)
+scripts/        DB loading script (data-generation script kept private — see below)
 sql/            Schema reference, setup-check queries, and analysis queries
 exports/        CSV exports of query results, for pulling into Sheets
-deliverables/   The leadership brief, and links/notes on the final Sheets workbook
-SPOILERS_do_not_open.md   Answer key for the seeded data quirks — see below
+deliverables/   The leadership brief, the Phase 6 mock question, and the narrative workbook
 ```
+
+Two files exist locally but are not part of this public copy:
+`SPOILERS_do_not_open.md` (answer key for the seeded data quirks) and
+`PHASE6_ANSWER_KEY_do_not_open.md` (grading key for the Phase 6 mock) —
+both intentionally withheld so they don't spoil the exercise.
 
 ## Setup
 
-Requires Python 3 (stdlib only — no dependencies to install).
+`data/opportunities.csv` and `db/sales_ops.db` are already included in
+this repo, so no setup is required to start querying — just point a
+SQLite client at `db/sales_ops.db`.
 
-```bash
-python scripts/generate_data.py   # writes data/opportunities.csv
-python scripts/load_db.py         # builds db/sales_ops.db from that CSV
-```
-
-Both scripts are deterministic (fixed random seed), so re-running them
-from scratch reproduces the exact same dataset.
+The generator script that produced `data/opportunities.csv`
+(`scripts/generate_data.py`) is intentionally excluded from this public
+copy: it contains the seeded-quirk parameters (which rep, product, and
+segment were built to under/over-perform, and by how much) as plain
+constants, which would spoil the exercise for anyone who opens it. Only
+`scripts/load_db.py` (CSV -> SQLite, no cleaning, no quirks) is included.
 
 ## Connecting and querying
 

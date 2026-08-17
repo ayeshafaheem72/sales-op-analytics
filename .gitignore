@@ -1,3 +1,7 @@
 # Answer keys -- not for the student, kept local only
 SPOILERS_do_not_open.md
 PHASE6_ANSWER_KEY_do_not_open.md
+
+# Contains the seeded-quirk parameters (rep/product/segment answers) in
+# plain code -- same spoiler risk as the two files above.
+scripts/generate_data.py
