@@ -1,0 +1,9 @@
+cut,value,won_count,decided_count,win_rate_pct
+product,Integration Suite,70,631,11.1
+product,Analytics Add-on,164,781,21.0
+product,Core Platform,320,1425,22.5
+product,Premium Support,73,322,22.7
+segment,Strategic,55,303,18.2
+segment,SMB,240,1247,19.2
+segment,Enterprise,133,665,20.0
+segment,Mid-Market,199,944,21.1

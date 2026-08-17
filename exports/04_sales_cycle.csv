@@ -1,0 +1,5 @@
+segment,decided_count,avg_cycle_days,min_cycle_days,max_cycle_days
+Enterprise,665,120.2,21.0,180.0
+Mid-Market,944,67.7,20.0,120.0
+SMB,1247,66.9,20.0,120.0
+Strategic,303,66.3,20.0,120.0

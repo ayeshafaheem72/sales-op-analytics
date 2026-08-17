@@ -1,0 +1,7 @@
+part,stage_label,reached_or_beyond,pct_of_prior_stage
+B: approx stage funnel,Prospecting,5000,
+B: approx stage funnel,Qualification,4386,87.7
+B: approx stage funnel,Needs Analysis,3909,89.1
+B: approx stage funnel,Proposal,3522,90.1
+B: approx stage funnel,Negotiation,3300,93.7
+B: approx stage funnel,Closed,3159,95.7
